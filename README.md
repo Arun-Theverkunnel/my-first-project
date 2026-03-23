@@ -10,3 +10,4 @@ Hi! I am learning GitHub as a student.
 - How to create a repository
 - How to edit a README file
 - How to make a commit
+git init
